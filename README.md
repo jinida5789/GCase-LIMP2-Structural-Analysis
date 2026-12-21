@@ -31,6 +31,29 @@ The AlphaFold 3 model reproduced 27 of 28 experimental interface residue pairs (
 
 Compound 32 was prioritized for mechanistic investigation, rather than established as a superior therapeutic candidate.
 
+## Structural Analysis
+
+### Figure 1. Structural Superposition
+
+![GCase structural superposition](GCase_Figure1.png)
+
+Structural alignment of compounds 31 and 32 with the GCase–LIMP-2 complex. No direct steric clashes were observed in the superimposed structures.
+
+### Figure 2. AI-Based Structural Prediction
+
+![AI structural prediction](GCase_Figure2.png)
+
+Comparison of AlphaFold 3 and Boltz-2 predictions with experimental structures.
+
+| Prediction condition | Median ligand RMSD |
+|---|---:|
+| Compound 31, single chain | 32.42 Å |
+| Compound 32, single chain | 7.83 Å |
+| Compound 32, two chains | 7.72 Å |
+
+Due to limited ligand pose accuracy, experimental co-crystal structures were prioritized for steric interference assessment.
+
+
 ## Proposed Validation Strategy
 
 - Compare substrate-dependent enzyme activation.
