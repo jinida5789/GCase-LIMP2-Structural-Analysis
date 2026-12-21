@@ -73,6 +73,18 @@ Structural superposition and AI-based predictions alone cannot establish traffic
 - Structure-based drug discovery
 - Targeted drug delivery
 
+
+## Research Materials
+
+- [Full Research Report (Korean)](GCase_Research_Report.pdf)
+- [Quantitative Distance Data](GCase_distances.csv)
+- [Structural Alignment Script](GCase_32_check.pml)
+- [Distance Measurement Script](GCase_distances.pml)
+- [Figure Generation Script](GCase_export.pml)
+
+The PyMOL scripts were developed with AI assistance for a prepared structural analysis session and are not a standalone reproducibility pipeline.
+
+
 ## Key References
 
 - [Sidransky et al., NEJM (2009)](https://doi.org/10.1056/NEJMoa0901281)
