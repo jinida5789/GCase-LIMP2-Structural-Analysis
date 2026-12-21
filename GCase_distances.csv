@@ -1,0 +1,4 @@
+﻿Model,Mobile PDB,Reference PDB,Aligned chain (both),Matched CA atoms,CA RMSD (Å),Mobile chain,Mobile residue,Mobile residue ID,Mobile atom,LIMP-2 chain,LIMP-2 residue,LIMP-2 residue ID,LIMP-2 atom,Minimum heavy-atom distance (Å)
+Compound 31,8P3E,9FJF,B,486,2.364,B,WSI,501,CL27,A,TYR,163,OH,42.828
+Compound 32,8P41,9FJF,B,486,2.379,A,WYC,509,C9,A,ALA,162,O,19.514
+Adjacent GCase,8P41,9FJF,B,486,2.379,A,PHE,347,CE1,A,GLN,164,OE1,15.582
