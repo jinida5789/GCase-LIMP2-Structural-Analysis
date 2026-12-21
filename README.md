@@ -76,7 +76,7 @@ Structural superposition and AI-based predictions alone cannot establish traffic
 
 ## Research Materials
 
-- [Full Research Report (Korean)](GCase_Research_Report.pdf)
+- [Full Research Report (Korean)](GCase_Research_Report.pdf.pdf)
 - [Quantitative Distance Data](GCase_distances.csv)
 - [Structural Alignment Script](GCase_32_check.pml)
 - [Distance Measurement Script](GCase_distances.pml)
