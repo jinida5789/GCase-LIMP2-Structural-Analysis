@@ -35,13 +35,12 @@ Compound 32 was prioritized for mechanistic investigation, rather than establish
 
 ### Figure 1. Structural Superposition
 
-![GCase structural superposition](GCase_Figure1.png)
+![GCase structural superposition](GCase_Figure1.png.PNG)
 
 Structural alignment of compounds 31 and 32 with the GCase–LIMP-2 complex. No direct steric clashes were observed in the superimposed structures.
 
-### Figure 2. AI-Based Structural Prediction
-
-![AI structural prediction](GCase_Figure2.png)
+### Figure 2. AI-Based Structural 
+![AI structural prediction](GCase_Figure2.png.PNG)
 
 Comparison of AlphaFold 3 and Boltz-2 predictions with experimental structures.
 
